@@ -60,3 +60,7 @@ coverage.xml
 docs/_build/
 venv/
 mirdotcom/_build
+
+# pixi environments
+.pixi/*
+!.pixi/config.toml
